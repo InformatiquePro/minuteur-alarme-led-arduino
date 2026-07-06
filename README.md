@@ -46,8 +46,8 @@ Ce projet est un système 2-en-1 conçu pour un espace de travail (bureau/atelie
 * `OUT` ➔ Broche **7**
 
 ### 4. Bandeau LED (WS2812B)
-* `5V` ➔ Alimentation externe 5V
-* `GND` ➔ GND Externe + GND Arduino
+* `5V` 
+* `GND` 
 * `DIN` (Data) ➔ Broche **6**
 
 ### 5. Écran 7-Segments & 74HC595
