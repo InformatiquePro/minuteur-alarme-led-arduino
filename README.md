@@ -20,6 +20,7 @@ Ce projet est un système 2-en-1 conçu pour un espace de travail (bureau/atelie
 2. **Tension du Lecteur RFID :** Le module RC522 doit IMPÉRATIVEMENT être branché sur la broche **3.3V** de l'Arduino. 
 3. **Réglage du capteur HC-SR501 :** Le code est conçu pour ce capteur précis. (Prend 1 minutes a démarer)
 4. **Câblage long (RFID) :** Si vous éloignez le lecteur RFID de la carte Arduino (ex: à la porte de la pièce), le signal SPI va se dégrader. Utilisez un **câble réseau RJ45** pour éviter les interférences.
+5. **Pour test uniquement** : le capteur RFID RC522 est en 3.3V MAIS l'arduino est en 5v donc même si on l'alimente en 3.3, sur les proche de com du capteur il se prend du 5v, ça l'abime à long terme...
 
 ---
 
